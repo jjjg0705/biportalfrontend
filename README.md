@@ -1,4 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OMNI Dashboard
+
+A comprehensive dashboard application built with Next.js, TypeScript, and Tailwind CSS. This application features a modern interface with multiple department reports and management tools.
+
+## Features
+
+- **Dynamic Dashboard**: Fully data-driven dashboard with categories and reports loaded from API
+- **Multi-tab Interface**: OMNI and Self-Service tabs with dynamic content per user
+- **Modern UI**: Responsive design with Tailwind CSS
+- **Real-time Updates**: Performance metrics and KPI tracking from live API data
+- **TypeScript**: Full type safety throughout the application
+- **Dynamic Categorization**: Categories and colors automatically generated from API response
+
+## Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS 4.0
+- **Icons**: Lucide React
+- **Package Manager**: npm
 
 ## Getting Started
 
@@ -16,21 +35,29 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── layout.tsx
+│   ├── page.tsx
+│   └── globals.css
+└── components/
 
-## Learn More
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The application uses modern React patterns with hooks and functional components. All components are built with TypeScript for type safety and Tailwind CSS for styling.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Build and Deploy
 
-## Deploy on Vercel
+To build the application for production:
+
+```bash
+npm run build
+npm start
+```
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

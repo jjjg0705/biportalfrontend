@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<ArrayOfIdentityServerClient xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<IdentityServerClient>
+		<ClientName>e1bi</ClientName>
+		<ClientId>e1bi</ClientId>
+		<ClientUrls>			
+			<!-- 生产环境 URLs (IIS) -->
+			<string>http://localhost</string>
+			<string>http://localhost/callback</string>
+			
+			<!-- 开发环境 URLs (Next.js) -->
+			<string>http://localhost:3000</string>
+			<string>http://localhost:3000/callback</string>
+			
+			<!-- 正式环境 URLs -->
+			<string>http://bi.yingfu.cn</string>
+			<string>http://bi.yingfu.cn/callback</string>
+		</ClientUrls>
+		<RequireConsent>false</RequireConsent>
+		
+		<!-- 确保支持 Implicit Flow -->
+		<Flow>Implicit</Flow>
+		<AllowAccessTokensViaBrowser>true</AllowAccessTokensViaBrowser>
+		
+		<!-- 允许的 Scopes -->
+		<AllowedScopes>
+			<string>openid</string>
+			<string>email</string>
+			<string>e1SystemAPI</string>
+		</AllowedScopes>
+		
+		<!-- 允许本地登录 -->
+		<EnableLocalLogin>true</EnableLocalLogin>
+	</IdentityServerClient>
+</ArrayOfIdentityServerClient>
